@@ -22,6 +22,7 @@
       nodejs
       grim
       lazydocker
+      lazygit
       marktext
     ];
 

@@ -262,7 +262,6 @@ layout {
 spawn-at-startup "noctalia"
 spawn-at-startup "firefox"
 spawn-at-startup "obsidian"
-spawn-at-startup "jetbrains-pycharm"
 spawn-at-startup "Telegram"
 spawn-at-startup "thunderbird"
 
