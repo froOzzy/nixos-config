@@ -21,8 +21,6 @@
       unzip
       nodejs
       grim
-      lazydocker
-      lazygit
       marktext
     ];
 
@@ -32,12 +30,15 @@
       ./modules/soft/alacritty.nix
       ./modules/soft/fish.nix
       ./modules/soft/firefox.nix
+      ./modules/soft/lazygit.nix
       ./modules/soft/nvim/neovim.nix
       ./modules/soft/pycharm.nix
       ./modules/soft/thunderbird.nix
       ./modules/soft/filezilla.nix
       ./modules/soft/screenshot.nix
       ./modules/soft/codex.nix
+      ./modules/soft/codex-isolated.nix
+      ./modules/soft/lazygit.nix
     ];
 
     home.sessionVariables = {

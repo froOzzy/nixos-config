@@ -6,3 +6,16 @@
 --
 -- Or remove existing autocmds by their group name (which is prefixed with `lazyvim_` for the defaults)
 -- e.g. vim.api.nvim_del_augroup_by_name("lazyvim_wrap_spell")
+
+vim.api.nvim_create_user_command("PyrightDocker", function(opts)
+  require("config.pyright_docker").run(opts.fargs)
+end, {
+  nargs = "*",
+  desc = "Sync Python dependencies from a running Compose service",
+})
+
+vim.api.nvim_create_user_command("PyrightDockerError", function()
+  require("config.pyright_docker").show_error()
+end, {
+  desc = "Show the last PyrightDocker error in a buffer",
+})

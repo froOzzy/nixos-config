@@ -1,6 +1,6 @@
 local M = {}
 
-local compose_files = { "compose.yaml", "compose.yml", "docker-compose.yaml", "docker-compose.yml" }
+local compose = require("config.compose")
 
 local function command(args, cwd)
   local result = vim.system(args, { cwd = cwd, text = true }):wait(10000)
@@ -16,8 +16,7 @@ end
 
 function M.path_mappings()
   local file = vim.api.nvim_buf_get_name(0)
-  local root = vim.fs.root(file ~= "" and file or vim.fn.getcwd(), compose_files)
-    or vim.fs.root(vim.fn.getcwd(), compose_files)
+  local root = compose.root(file ~= "" and file or vim.fn.getcwd()) or compose.root(vim.fn.getcwd())
   assert(root, "Docker debug: no Compose file found above the current file or working directory")
 
   local service = vim.g.django_debug_service or "debug"

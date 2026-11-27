@@ -22,7 +22,7 @@ in
       lua-language-server
       stylua
       git
-      lazygit
+      config.programs.lazygit.package
       wget
     ];
   };
