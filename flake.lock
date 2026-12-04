@@ -3,11 +3,11 @@
     "codex-isolated": {
       "flake": false,
       "locked": {
-        "lastModified": 1795593911,
-        "narHash": "sha256-Z0dfQyctyZjif4O3xyuZqo6rq9g4b2bE8ynPPM3IYKY=",
+        "lastModified": 1796187791,
+        "narHash": "sha256-wz1EqzZH0iWIil5owAlB9UqfTujhAT2GMUNmdPfvmy0=",
         "ref": "master",
-        "rev": "b56e0663bed61ba76b83aabc0dc4cea73f6afb9e",
-        "revCount": 19,
+        "rev": "0fd01fb792bfbfa0ef798cb197046f00ab040504",
+        "revCount": 54,
         "type": "git",
         "url": "https://git.medrocket.ru/public_packages/codex-isolated.git"
       },

@@ -27,7 +27,8 @@
     imports = [
       ./modules/environments/cosmic/home.nix
       ./modules/environments/niri/home.nix
-      ./modules/soft/alacritty.nix
+      #./modules/soft/alacritty.nix
+      ./modules/soft/ghostty.nix
       ./modules/soft/fish.nix
       ./modules/soft/firefox.nix
       ./modules/soft/lazygit.nix

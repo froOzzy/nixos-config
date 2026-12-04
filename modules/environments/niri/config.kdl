@@ -398,7 +398,7 @@ binds {
     Mod+Shift+Slash { show-hotkey-overlay; }
 
     // Suggested binds for running programs: terminal, app launcher, screen locker.
-    Ctrl+Escape hotkey-overlay-title="Open a Terminal: alacritty" { spawn "alacritty"; }
+    Ctrl+Escape hotkey-overlay-title="Open a Terminal: ghostty" { spawn "ghostty"; }
     Mod+Space hotkey-overlay-title="Run an Application: noctalia-shell" { spawn "noctalia" "msg" "panel-toggle" "launcher"; }
     Super+L hotkey-overlay-title="Lock the Screen: noctalia-lock" { spawn "noctalia" "msg" "session" "lock"; }
     Mod+E { spawn "cosmic-files"; }
