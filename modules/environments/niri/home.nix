@@ -5,9 +5,15 @@ let
   niriConfigPath = "/home/vladislav/.config/nixos-config/modules/environments/niri/config.kdl";
   noctaliaConfigPath = "/home/vladislav/.config/nixos-config/modules/environments/niri/config.toml";
   noctaliaColorPath = "/home/vladislav/.config/nixos-config/modules/environments/niri/cosmic.json";
+  lucioleTemplatePath = "/home/vladislav/.config/nixos-config/modules/environments/niri/luciole.toml";
 in
 
 {
+  xdg.mimeApps = {
+    enable = true;
+    defaultApplications."inode/directory" = [ "dev.noctalia.luciole.desktop" ];
+  };
+
   # Используем home.file вместо xdg.configFile, чтобы избежать ошибки '$HOME'
   home.file.".config/niri/config.kdl" = {
     source = config.lib.file.mkOutOfStoreSymlink niriConfigPath;
@@ -19,6 +25,10 @@ in
 
   home.file.".config/noctalia/palettes/cosmic.json" = {
     source = config.lib.file.mkOutOfStoreSymlink noctaliaColorPath;
+  };
+
+  home.file.".config/noctalia/templates/luciole.toml" = {
+    source = config.lib.file.mkOutOfStoreSymlink lucioleTemplatePath;
   };
 
 

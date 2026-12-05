@@ -88,7 +88,12 @@ source = "custom"
 wallpaper_scheme = "m3-tonal-spot"
 
     [theme.templates]
+    enable_builtin_templates = true
     builtin_ids = [ "niri" ]
+
+    [theme.templates.user.luciole]
+    input_path = "$XDG_CONFIG_HOME/noctalia/templates/luciole.toml"
+    output_path = "$XDG_CONFIG_HOME/luciole/colors.toml"
 
 [wallpaper.default]
 path = "/home/vladislav/.config/nixos-config/modules/wallpapers/astronaut.png"
