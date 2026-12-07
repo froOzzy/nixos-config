@@ -5,6 +5,7 @@ let
   niriConfigPath = "/home/vladislav/.config/nixos-config/modules/environments/niri/config.kdl";
   noctaliaConfigPath = "/home/vladislav/.config/nixos-config/modules/environments/niri/config.toml";
   noctaliaColorPath = "/home/vladislav/.config/nixos-config/modules/environments/niri/cosmic.json";
+  lucioleTemplatePath = "/home/vladislav/.config/nixos-config/modules/environments/niri/luciole.toml";
 in
 
 {
@@ -21,6 +22,9 @@ in
     source = config.lib.file.mkOutOfStoreSymlink noctaliaColorPath;
   };
 
+  home.file.".config/noctalia/templates/luciole.toml" = {
+    source = config.lib.file.mkOutOfStoreSymlink lucioleTemplatePath;
+  };
 
   # Курсор
   home.pointerCursor = {

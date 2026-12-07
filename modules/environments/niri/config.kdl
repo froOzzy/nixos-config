@@ -401,7 +401,7 @@ binds {
     Ctrl+Escape hotkey-overlay-title="Open a Terminal: ghostty" { spawn "ghostty"; }
     Mod+Space hotkey-overlay-title="Run an Application: noctalia-shell" { spawn "noctalia" "msg" "panel-toggle" "launcher"; }
     Super+L hotkey-overlay-title="Lock the Screen: noctalia-lock" { spawn "noctalia" "msg" "session" "lock"; }
-    Mod+E { spawn "cosmic-files"; }
+    Mod+E { spawn "luciole"; }
     Mod+B { spawn "firefox"; }
 
     // Use spawn-sh to run a shell command. Do this if you need pipes, multiple commands, etc.
@@ -669,3 +669,5 @@ binds {
 xwayland-satellite {
   path "/run/current-system/sw/bin/xwayland-satellite" 
 }
+
+include "noctalia.kdl"
