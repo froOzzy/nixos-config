@@ -31,6 +31,7 @@
       ./modules/soft/ghostty.nix
       ./modules/soft/fish.nix
       ./modules/soft/firefox.nix
+      ./modules/soft/plane.nix
       ./modules/soft/lazygit.nix
       ./modules/soft/nvim/neovim.nix
       ./modules/soft/pycharm.nix
